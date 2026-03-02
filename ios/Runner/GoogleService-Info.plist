@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyAn7Gz1bwre49aXhZCLcOsi2h3AwS8oJeE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>108345577458</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.ex.fb</string>
+	<key>PROJECT_ID</key>
+	<string>withcenter-test-6-firebase</string>
+	<key>STORAGE_BUCKET</key>
+	<string>withcenter-test-6-firebase.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:108345577458:ios:4aad4e67d51cb67e8ca56b</string>
+	<key>DATABASE_URL</key>
+	<string>https://withcenter-test-6-firebase-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+</dict>
+</plist>
